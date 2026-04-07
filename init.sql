@@ -1,0 +1,2 @@
+-- Optional init script executed on first container startup
+-- Add your schema or seed data here if needed.
